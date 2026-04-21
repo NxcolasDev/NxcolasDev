@@ -1,16 +1,31 @@
-## Hi there 👋
+# 👋 Olá, eu sou o Nicolas
 
-<!--
-**NxcolasDev/NxcolasDev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Desenvolvedor em formação focado em construir projetos reais
+🚀 Atualmente trabalhando no projeto **Élan** (sistema de aprendizado com IA)
+📚 Estudando: Node.js, React, PostgreSQL e Docker
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tecnologias
+
+* JavaScript (Node.js)
+* React
+* PostgreSQL
+* Docker
+* HTML & CSS
+
+---
+
+## 📌 Projetos em destaque
+
+* 🚧 Élan (em desenvolvimento)
+* 🔜 Projetos de automação com Python
+* 🔜 Aplicações web completas
+
+---
+
+## 🎯 Objetivo
+
+Conseguir minha primeira oportunidade como desenvolvedor e evoluir na área de software e IA.
+
+---
